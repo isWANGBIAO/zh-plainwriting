@@ -1,0 +1,4 @@
+interface:
+  display_name: "去 AI 味"
+  short_description: "清理中文稿的模板句、防御式说明和多余标题，保留事实与技术条件"
+  default_prompt: "用 $zh-plainwriting 审阅这篇中文稿，指出该删的套话和必须保留的限定。"
